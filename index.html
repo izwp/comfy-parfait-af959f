@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inner Zen Wellness — 30-Day Self Healing Programs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Tiro+Devanagari+Hindi:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --forest: #1a2e1e;
+  --forest2: #243d28;
+  --sage: #4a7c59;
+  --sage-l: #8fb89a;
+  --sage-xl: #e8f2eb;
+  --cream: #fdf8f0;
+  --cream2: #f5ede0;
+  --gold: #c9a84c;
+  --gold-l: #e8d48a;
+  --gold-d: #8a6a1e;
+  --earth: #2d1f0e;
+  --muted: #7a6e62;
+  --border: #ddd5c8;
+  --white: #fffffe;
+
+  --r1: #b8435a; --r1l: #fce8ed; --r1xl: #fdf2f5;
+  --e1: #2e7d8c; --e1l: #c8e8ed; --e1xl: #eef7f9;
+  --f1: #2e7a52; --f1l: #c8e8d8; --f1xl: #eef7f2;
+  --c1: #4a4880; --c1l: #d0d0ee; --c1xl: #f0f0f9;
+  --k1: #b86b2e; --k1l: #f0d8c0; --k1xl: #fdf5ee;
+  --s1: #3a6b4a; --s1l: #c8dccc; --s1xl: #eef4f0;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: var(--cream);
+  color: var(--earth);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--sage); border-radius: 2px; }
+
+/* ─── NAV ─── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 18px 48px;
+  display: flex; align-items: center; justify-content: space-between;
+  transition: all 0.4s ease;
+}
+nav.scrolled {
+  background: rgba(26, 46, 30, 0.97);
+  backdrop-filter: blur(12px);
+  padding: 12px 48px;
+  box-shadow: 0 2px 32px rgba(0,0,0,0.25);
+}
+.nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-logo-icon {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), #e8d48a);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+.nav-links {
+  display: flex; align-items: center; gap: 32px;
+  list-style: none;
+}
+.nav-links a {
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--gold-l); }
+.nav-cta {
+  background: var(--gold);
+  color: var(--forest) !important;
+  padding: 9px 22px !important;
+  border-radius: 24px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  font-size: 13px !important;
+  transition: all 0.2s !important;
+}
+.nav-cta:hover { background: var(--gold-l) !important; transform: translateY(-1px); }
+@media(max-width:768px){ .nav-links { display:none; } nav { padding: 16px 24px; } }
+
+/* ─── HERO ─── */
+.hero {
+  min-height: 100vh;
+  background: var(--forest);
+  position: relative;
+  display: flex; align-items: center;
+  overflow: hidden;
+  padding: 120px 48px 80px;
+}
+
+/* Animated mandala bg */
+.mandala-bg {
+  position: absolute;
+  right: -120px; top: 50%;
+  transform: translateY(-50%);
+  width: 720px; height: 720px;
+  opacity: 0.07;
+  animation: slowRotate 40s linear infinite;
+}
+@keyframes slowRotate { to { transform: translateY(-50%) rotate(360deg); } }
+
+.mandala-bg2 {
+  position: absolute;
+  left: -200px; bottom: -200px;
+  width: 600px; height: 600px;
+  opacity: 0.04;
+  animation: slowRotate2 60s linear infinite;
+}
+@keyframes slowRotate2 { to { transform: rotate(-360deg); } }
+
+/* Floating particles */
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--gold);
+  opacity: 0.15;
+  animation: float 8s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.15; }
+  50% { transform: translateY(-30px) scale(1.1); opacity: 0.25; }
+}
+
+.hero-content {
+  position: relative; z-index: 2;
+  max-width: 640px;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(201,168,76,0.15);
+  border: 1px solid rgba(201,168,76,0.35);
+  color: var(--gold-l);
+  padding: 6px 18px;
+  border-radius: 24px;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+  animation: fadeSlideUp 0.8s ease forwards;
+}
+.badge-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  animation: pulseDot 2s ease-in-out infinite;
+}
+@keyframes pulseDot {
+  0%,100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.7); }
+}
+
+.hero-title-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(52px, 7vw, 88px);
+  font-weight: 300;
+  color: var(--white);
+  line-height: 1.0;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+  animation: fadeSlideUp 0.9s ease 0.1s forwards;
+  opacity: 0;
+}
+.hero-title-en em {
+  font-style: italic;
+  color: var(--gold);
+  font-weight: 400;
+}
+.hero-title-hi {
+  font-family: 'Tiro Devanagari Hindi', serif;
+  font-size: clamp(20px, 2.5vw, 28px);
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 28px;
+  font-weight: 400;
+  animation: fadeSlideUp 1s ease 0.2s forwards;
+  opacity: 0;
+}
+.hero-desc {
+  font-size: 16px;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.85;
+  margin-bottom: 40px;
+  max-width: 520px;
+  animation: fadeSlideUp 1s ease 0.3s forwards;
+  opacity: 0;
+}
+.hero-desc span {
+  color: var(--sage-l);
+  font-weight: 500;
+}
+.hero-actions {
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  animation: fadeSlideUp 1s ease 0.4s forwards;
+  opacity: 0;
+}
+.btn-primary {
+  background: var(--gold);
+  color: var(--forest);
+  padding: 15px 34px;
+  border-radius: 32px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: all 0.25s;
+  letter-spacing: 0.02em;
+  box-shadow: 0 8px 24px rgba(201,168,76,0.35);
+}
+.btn-primary:hover {
+  background: var(--gold-l);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(201,168,76,0.45);
+}
+.btn-secondary {
+  color: rgba(255,255,255,0.8);
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+  border: none;
+  background: none;
+  text-decoration: none;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: color 0.2s;
+  letter-spacing: 0.02em;
+}
+.btn-secondary:hover { color: var(--gold-l); }
+.btn-arrow {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+.btn-secondary:hover .btn-arrow {
+  border-color: var(--gold);
+  background: rgba(201,168,76,0.1);
+}
+
+.hero-stats {
+  position: absolute; bottom: 48px; left: 48px; right: 48px;
+  z-index: 2;
+  display: flex; gap: 40px; flex-wrap: wrap;
+  animation: fadeSlideUp 1s ease 0.6s forwards;
+  opacity: 0;
+}
+.hero-stat {
+  display: flex; flex-direction: column;
+}
+.hero-stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1;
+}
+.hero-stat-label {
+  font-size: 11.5px;
+  color: rgba(255,255,255,0.45);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-top: 4px;
+}
+.hero-stat-divider {
+  width: 1px;
+  background: rgba(255,255,255,0.12);
+  align-self: stretch;
+  margin: 4px 0;
+}
+
+/* Right side visual */
+.hero-visual {
+  position: absolute;
+  right: 0; top: 0; bottom: 0;
+  width: 46%;
+  overflow: hidden;
+  z-index: 1;
+}
+.hero-visual::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 200px;
+  background: linear-gradient(to right, var(--forest), transparent);
+  z-index: 2;
+}
+.hero-visual-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.35;
+  filter: saturate(0.6);
+}
+/* SVG lotus as hero visual */
+.hero-lotus {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 460px;
+  height: 460px;
+  opacity: 0.12;
+  z-index: 1;
+}
+@media(max-width:768px) {
+  .hero { padding: 100px 24px 120px; }
+  .hero-visual, .hero-lotus, .mandala-bg { display: none; }
+  .hero-stats { bottom: 28px; left: 24px; gap: 24px; }
+  .hero-stat-num { font-size: 28px; }
+}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── SECTION COMMON ─── */
+section { padding: 100px 48px; }
+@media(max-width:768px) { section { padding: 64px 24px; } }
+.section-eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--sage);
+  margin-bottom: 16px;
+}
+.section-eyebrow::before, .section-eyebrow::after {
+  content: '';
+  display: block;
+  height: 1px;
+  width: 32px;
+  background: var(--sage);
+  opacity: 0.5;
+}
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(36px, 4.5vw, 58px);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--forest);
+  margin-bottom: 20px;
+}
+.section-title em { font-style: italic; color: var(--sage); }
+.section-title-hi {
+  font-family: 'Tiro Devanagari Hindi', serif;
+  font-size: clamp(18px, 2.5vw, 26px);
+  color: var(--muted);
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+.section-sub {
+  font-size: 16px;
+  color: var(--muted);
+  max-width: 560px;
+  line-height: 1.85;
+}
+.max-w { max-width: 1200px; margin: 0 auto; }
+
+/* ─── ABOUT STRIP ─── */
+.about-strip {
+  background: var(--forest2);
+  padding: 56px 48px;
+}
+.about-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  gap: 0;
+  align-items: center;
+}
+.about-item { text-align: center; padding: 0 32px; }
+.about-item-icon {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: rgba(201,168,76,0.12);
+  border: 1px solid rgba(201,168,76,0.25);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  margin: 0 auto 14px;
+}
+.about-item-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--gold-l);
+  margin-bottom: 6px;
+}
+.about-item-desc {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.6;
+}
+.about-divider {
+  width: 1px; height: 80px;
+  background: rgba(255,255,255,0.08);
+}
+@media(max-width:768px){
+  .about-inner { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .about-divider { display:none; }
+  .about-item { padding: 0; }
+}
+
+/* ─── PROGRAMS SECTION ─── */
+.programs-section { background: var(--cream); }
+.programs-header { max-width: 1100px; margin: 0 auto 60px; }
+.programs-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media(max-width:900px){ .programs-grid { grid-template-columns: 1fr 1fr; } }
+@media(max-width:600px){ .programs-grid { grid-template-columns: 1fr; } }
+
+.prog-card {
+  background: var(--white);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  cursor: pointer;
+  position: relative;
+}
+.prog-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 24px 64px rgba(26,46,30,0.12);
+}
+.prog-card-top {
+  padding: 32px 28px 24px;
+  position: relative;
+  overflow: hidden;
+}
+.prog-bg-shape {
+  position: absolute;
+  right: -30px; top: -30px;
+  width: 140px; height: 140px;
+  border-radius: 50%;
+  opacity: 0.12;
+  transition: transform 0.4s ease;
+}
+.prog-card:hover .prog-bg-shape { transform: scale(1.3); }
+.prog-card-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  opacity: 0.6;
+}
+.prog-icon-wrap {
+  width: 56px; height: 56px;
+  border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26px;
+  margin-bottom: 16px;
+  border: 1px solid;
+  transition: transform 0.3s;
+}
+.prog-card:hover .prog-icon-wrap { transform: rotate(-6deg) scale(1.1); }
+.prog-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.15;
+  margin-bottom: 4px;
+  color: var(--forest);
+}
+.prog-name-hi {
+  font-family: 'Tiro Devanagari Hindi', serif;
+  font-size: 15px;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+.prog-card-body { padding: 0 28px 24px; }
+.prog-divider { height: 1px; background: var(--border); margin: 0 0 18px; }
+.prog-target {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+.prog-outcome {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--forest);
+  display: flex; align-items: flex-start; gap: 8px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+.prog-outcome::before { content: '→'; color: var(--sage); font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+.prog-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+.prog-tag {
+  padding: 3px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 500;
+  border: 1px solid;
+}
+.prog-card-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 28px;
+  border-top: 1px solid var(--border);
+}
+.prog-duration {
+  font-size: 12px;
+  color: var(--muted);
+  display: flex; align-items: center; gap: 5px;
+}
+.prog-cta {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sage);
+  display: flex; align-items: center; gap: 5px;
+  text-decoration: none;
+  transition: gap 0.2s;
+}
+.prog-card:hover .prog-cta { gap: 9px; }
+
+/* ─── JOURNEY SECTION ─── */
+.journey-section { background: var(--forest); padding: 100px 48px; }
+.journey-inner { max-width: 1100px; margin: 0 auto; }
+.journey-header { margin-bottom: 64px; }
+.journey-header .section-title { color: var(--white); }
+.journey-header .section-title-hi { color: rgba(255,255,255,0.45); }
+.journey-header .section-eyebrow { color: var(--gold); }
+.journey-header .section-eyebrow::before,
+.journey-header .section-eyebrow::after { background: var(--gold); }
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  position: relative;
+}
+.journey-grid::before {
+  content: '';
+  position: absolute;
+  top: 32px; left: 15%; right: 15%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(201,168,76,0.3), var(--gold), rgba(201,168,76,0.3), transparent);
+}
+@media(max-width:700px){ .journey-grid { grid-template-columns: 1fr 1fr; gap: 32px; } .journey-grid::before { display:none; } }
+.journey-step { text-align: center; padding: 0 16px; position: relative; }
+.journey-dot {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: rgba(201,168,76,0.1);
+  border: 1px solid rgba(201,168,76,0.3);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 24px;
+  position: relative; z-index: 1;
+  transition: all 0.3s;
+}
+.journey-step:hover .journey-dot {
+  background: rgba(201,168,76,0.2);
+  border-color: var(--gold);
+  transform: scale(1.1);
+}
+.journey-step-num {
+  position: absolute; top: -8px; right: -8px;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--forest);
+  font-size: 10px;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.journey-step-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+.journey-step-desc {
+  font-size: 13px;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.7;
+}
+
+/* ─── TESTIMONIALS ─── */
+.testimonials-section { background: var(--cream2); padding: 100px 48px; overflow: hidden; }
+.testimonials-inner { max-width: 1100px; margin: 0 auto; }
+.testimonials-header { margin-bottom: 52px; }
+.testimonials-track {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media(max-width:900px){ .testimonials-track { grid-template-columns: 1fr 1fr; } }
+@media(max-width:600px){ .testimonials-track { grid-template-columns: 1fr; } }
+.testi-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.testi-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.08); }
+.testi-quote-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 72px;
+  line-height: 0.7;
+  color: var(--sage-xl);
+  margin-bottom: 14px;
+  display: block;
+  font-weight: 700;
+}
+.testi-text {
+  font-size: 14.5px;
+  color: var(--earth);
+  line-height: 1.85;
+  margin-bottom: 20px;
+  font-style: italic;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+}
+.testi-text-hi {
+  font-family: 'Tiro Devanagari Hindi', serif;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-avatar {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+  color: #fff;
+}
+.testi-name { font-weight: 600; font-size: 14px; color: var(--forest); }
+.testi-program { font-size: 12px; color: var(--sage); margin-top: 2px; }
+.testi-stars { color: var(--gold); font-size: 14px; margin-bottom: 16px; letter-spacing: 2px; }
+.testi-program-badge {
+  position: absolute; top: 20px; right: 20px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+/* ─── MANUDADA SECTION ─── */
+.founder-section { background: var(--white); padding: 100px 48px; }
+.founder-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+}
+@media(max-width:768px){ .founder-inner { grid-template-columns: 1fr; gap: 40px; } }
+.founder-visual {
+  position: relative;
+}
+.founder-frame {
+  width: 100%; aspect-ratio: 4/5;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--forest2), var(--sage));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 80px;
+  color: rgba(255,255,255,0.15);
+  overflow: hidden;
+  position: relative;
+}
+.founder-frame-content {
+  text-align: center; z-index: 1;
+}
+.founder-frame-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  color: rgba(255,255,255,0.8);
+  margin-top: 16px;
+}
+.founder-frame-title {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.founder-badge {
+  position: absolute;
+  bottom: -20px; right: -20px;
+  background: var(--gold);
+  color: var(--forest);
+  border-radius: 20px;
+  padding: 16px 22px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+.founder-badge-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+  display: block;
+}
+.founder-badge-label { font-size: 11px; font-weight: 600; letter-spacing: 0.05em; }
+.founder-content .section-eyebrow { color: var(--sage); }
+.founder-content .section-eyebrow::before,
+.founder-content .section-eyebrow::after { background: var(--sage); }
+.founder-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-style: italic;
+  color: var(--forest);
+  line-height: 1.5;
+  padding: 20px 0 20px 24px;
+  border-left: 3px solid var(--gold);
+  margin: 24px 0 28px;
+}
+.founder-desc {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+.founder-creds { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.founder-cred {
+  display: flex; align-items: center; gap: 7px;
+  background: var(--sage-xl);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  color: var(--sage);
+  font-weight: 500;
+}
+
+/* ─── CTA SECTION ─── */
+.cta-section {
+  background: linear-gradient(135deg, var(--forest), #2a4a30);
+  padding: 100px 48px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.cta-mandala {
+  position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%,-50%);
+  width: 700px; height: 700px;
+  opacity: 0.04;
+  animation: slowRotate 50s linear infinite;
+}
+.cta-inner { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+.cta-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 400;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+.cta-title em { font-style: italic; color: var(--gold); }
+.cta-title-hi {
+  font-family: 'Tiro Devanagari Hindi', serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  color: rgba(255,255,255,0.45);
+  margin-bottom: 24px;
+}
+.cta-desc { font-size: 16px; color: rgba(255,255,255,0.6); margin-bottom: 40px; line-height: 1.8; }
+.cta-actions { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+.cta-guarantee {
+  font-size: 12px; color: rgba(255,255,255,0.4);
+  margin-top: 20px;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+}
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--earth);
+  padding: 48px;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px;
+}
+.footer-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--gold);
+  display: flex; align-items: center; gap: 10px;
+}
+.footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+.footer-links a { color: rgba(255,255,255,0.45); font-size: 13px; text-decoration: none; transition: color 0.2s; }
+.footer-links a:hover { color: var(--gold-l); }
+.footer-copy { font-size: 12px; color: rgba(255,255,255,0.25); }
+
+/* ─── PROGRAM-SPECIFIC COLORS ─── */
+.prog-rel { --c: var(--r1); --cl: var(--r1l); --cxl: var(--r1xl); }
+.prog-emo { --c: var(--e1); --cl: var(--e1l); --cxl: var(--e1xl); }
+.prog-fin { --c: var(--f1); --cl: var(--f1l); --cxl: var(--f1xl); }
+.prog-car { --c: var(--c1); --cl: var(--c1l); --cxl: var(--c1xl); }
+.prog-kid { --c: var(--k1); --cl: var(--k1l); --cxl: var(--k1xl); }
+.prog-str { --c: var(--s1); --cl: var(--s1l); --cxl: var(--s1xl); }
+.prog-card .prog-bg-shape { background: var(--c); }
+.prog-card .prog-card-num { color: var(--c); }
+.prog-card .prog-icon-wrap { background: var(--cxl); border-color: var(--cl); }
+.prog-card .prog-tag { background: var(--cxl); color: var(--c); border-color: var(--cl); }
+.prog-card .prog-cta { color: var(--c); }
+.prog-card:hover { border-color: var(--cl); }
+
+/* Sticky enroll bar */
+.sticky-bar {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 99;
+  background: var(--forest);
+  border-top: 1px solid rgba(201,168,76,0.2);
+  padding: 12px 48px;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  transform: translateY(100%);
+  transition: transform 0.4s ease;
+}
+.sticky-bar.visible { transform: translateY(0); }
+.sticky-bar-text { font-size: 14px; color: rgba(255,255,255,0.7); }
+.sticky-bar-text strong { color: var(--gold); }
+@media(max-width:600px){ .sticky-bar { padding: 12px 20px; } }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">
+    <div class="nav-logo-icon">🪷</div>
+    Inner Zen Wellness
+  </div>
+  <ul class="nav-links">
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#founder">ManuDada</a></li>
+    <li><a href="#testimonials">Stories</a></li>
+    <li><a href="#enroll" class="nav-cta">Enroll Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+  <!-- Animated particles -->
+  <div class="particle" style="width:6px;height:6px;top:20%;left:15%;animation-delay:0s;animation-duration:7s"></div>
+  <div class="particle" style="width:4px;height:4px;top:60%;left:25%;animation-delay:2s;animation-duration:9s"></div>
+  <div class="particle" style="width:5px;height:5px;top:35%;left:70%;animation-delay:4s;animation-duration:6s"></div>
+  <div class="particle" style="width:3px;height:3px;top:75%;left:55%;animation-delay:1s;animation-duration:11s"></div>
+  <div class="particle" style="width:7px;height:7px;top:15%;left:85%;animation-delay:3s;animation-duration:8s"></div>
+
+  <!-- Mandala SVGs -->
+  <svg class="mandala-bg" viewBox="0 0 400 400" fill="none">
+    <circle cx="200" cy="200" r="190" stroke="#c9a84c" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="150" stroke="#c9a84c" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="110" stroke="#c9a84c" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="70" stroke="#c9a84c" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="30" stroke="#c9a84c" stroke-width="0.5"/>
+    <line x1="200" y1="10" x2="200" y2="390" stroke="#c9a84c" stroke-width="0.3"/>
+    <line x1="10" y1="200" x2="390" y2="200" stroke="#c9a84c" stroke-width="0.3"/>
+    <line x1="60" y1="60" x2="340" y2="340" stroke="#c9a84c" stroke-width="0.3"/>
+    <line x1="340" y1="60" x2="60" y2="340" stroke="#c9a84c" stroke-width="0.3"/>
+    <polygon points="200,20 380,310 20,310" stroke="#c9a84c" stroke-width="0.4" fill="none"/>
+    <polygon points="200,380 20,90 380,90" stroke="#c9a84c" stroke-width="0.4" fill="none"/>
+    <polygon points="200,50 350,280 50,280" stroke="#c9a84c" stroke-width="0.3" fill="none"/>
+    <polygon points="200,350 50,120 350,120" stroke="#c9a84c" stroke-width="0.3" fill="none"/>
+  </svg>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Mission Niramya · Self Healing Programs
+    </div>
+    <h1 class="hero-title-en">Heal Your<br><em>Inner World.</em><br>Transform Your Life.</h1>
+    <p class="hero-title-hi">अपनी आत्मा को ठीक करें — 30 दिनों में</p>
+    <p class="hero-desc">
+      Six deeply transformative 30-day programs rooted in <span>Vedic psychology</span> and modern healing science. Daily practices, live Zoom sessions, AI workbook — designed for people who are ready to heal from the inside out.
+    </p>
+    <div class="hero-actions">
+      <a href="#programs" class="btn-primary">Explore Programs <span>🪷</span></a>
+      <a href="#journey" class="btn-secondary">How it works <span class="btn-arrow">→</span></a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="hero-stat-num">6</span>
+      <span class="hero-stat-label">Healing Programs</span>
+    </div>
+    <div class="hero-stat-divider"></div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">30</span>
+      <span class="hero-stat-label">Days to Transform</span>
+    </div>
+    <div class="hero-stat-divider"></div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">10K+</span>
+      <span class="hero-stat-label">Lives Healed</span>
+    </div>
+    <div class="hero-stat-divider"></div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">30</span>
+      <span class="hero-stat-label">Years Experience</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT STRIP -->
+<div class="about-strip">
+  <div class="about-inner">
+    <div class="about-item reveal">
+      <div class="about-item-icon">🧘</div>
+      <div class="about-item-title">Vedic Psychology</div>
+      <div class="about-item-desc">Ancient wisdom for modern healing — Samskara, Chitta, Vedic tools</div>
+    </div>
+    <div class="about-divider"></div>
+    <div class="about-item reveal">
+      <div class="about-item-icon">🔬</div>
+      <div class="about-item-title">Modern Methods</div>
+      <div class="about-item-desc">EFT tapping, hypnotherapy, NLP — evidence-based healing techniques</div>
+    </div>
+    <div class="about-divider"></div>
+    <div class="about-item reveal">
+      <div class="about-item-icon">🤖</div>
+      <div class="about-item-title">AI-Powered Workbook</div>
+      <div class="about-item-desc">Personalised AI feedback on your daily reflections and exercises</div>
+    </div>
+    <div class="about-divider"></div>
+    <div class="about-item reveal">
+      <div class="about-item-icon">🌍</div>
+      <div class="about-item-title">Hindi + English</div>
+      <div class="about-item-desc">Full bilingual support — learn and heal in your mother tongue</div>
+    </div>
+  </div>
+</div>
+
+<!-- PROGRAMS -->
+<section class="programs-section" id="programs">
+  <div class="programs-header reveal">
+    <div class="section-eyebrow">6 Healing Programs</div>
+    <h2 class="section-title">Choose Your Path<br>to <em>Transformation</em></h2>
+    <p class="section-title-hi">अपनी healing journey शुरू करें — 30 दिनों में</p>
+    <p class="section-sub">Each program follows a proven 4-week arc: Awareness → Release → Reprogramming → Integration. Live weekend sessions on Zoom. Daily workbook. AI feedback. Community support.</p>
+  </div>
+  <div class="programs-grid max-w">
+
+    <!-- 1. Relationship -->
+    <div class="prog-card prog-rel reveal">
+      <div class="prog-card-top">
+        <div class="prog-bg-shape"></div>
+        <div class="prog-card-num">Program 01</div>
+        <div class="prog-icon-wrap">❤️</div>
+        <div class="prog-name">Relationship<br>Mastery</div>
+        <div class="prog-name-hi">रिश्तों की मास्टरी</div>
+      </div>
+      <div class="prog-card-body">
+        <div class="prog-divider"></div>
+        <div class="prog-target">For those struggling with marriage, family conflict, emotional distance, or repeated relationship wounds.</div>
+        <div class="prog-outcome">Emotional security + healthy boundaries that last a lifetime</div>
+        <div class="prog-tags">
+          <span class="prog-tag">Inner Child</span>
+          <span class="prog-tag">Family Constellation</span>
+          <span class="prog-tag">EFT</span>
+        </div>
+      </div>
+      <div class="prog-card-footer">
+        <span class="prog-duration">⏱ 8 weekends · 30 days</span>
+        <a href="#enroll" class="prog-cta">Enroll →</a>
+      </div>
+    </div>
+
+    <!-- 2. Emotional -->
+    <div class="prog-card prog-emo reveal" style="transition-delay:0.08s">
+      <div class="prog-card-top">
+        <div class="prog-bg-shape"></div>
+        <div class="prog-card-num">Program 02</div>
+        <div class="prog-icon-wrap">🌊</div>
+        <div class="prog-name">Emotional<br>Healing</div>
+        <div class="prog-name-hi">भावनात्मक उपचार</div>
+      </div>
+      <div class="prog-card-body">
+        <div class="prog-divider"></div>
+        <div class="prog-target">For chronic sadness, anger, anxiety, past trauma, or that deep unnamed heaviness you carry every day.</div>
+        <div class="prog-outcome">Emotional regulation + lasting inner peace from the root</div>
+        <div class="prog-tags">
+          <span class="prog-tag">Hypnotherapy</span>
+          <span class="prog-tag">Samskara Release</span>
+          <span class="prog-tag">PLR</span>
+        </div>
+      </div>
+      <div class="prog-card-footer">
+        <span class="prog-duration">⏱ 8 weekends · 30 days</span>
+        <a href="#enroll" class="prog-cta">Enroll →</a>
+      </div>
+    </div>
+
+    <!-- 3. Financial -->
+    <div class="prog-card prog-fin reveal" style="transition-delay:0.16s">
+      <div class="prog-card-top">
+        <div class="prog-bg-shape"></div>
+        <div class="prog-card-num">Program 03</div>
+        <div class="prog-icon-wrap">💚</div>
+        <div class="prog-name">Financial<br>Abundance</div>
+        <div class="prog-name-hi">वित्तीय समृद्धि</div>
+      </div>
+      <div class="prog-card-body">
+        <div class="prog-divider"></div>
+        <div class="prog-target">For those with money blocks, scarcity consciousness, financial anxiety, or beliefs like "I don't deserve wealth."</div>
+        <div class="prog-outcome">Abundant mindset + breaking the poverty consciousness cycle</div>
+        <div class="prog-tags">
+          <span class="prog-tag">Belief Reprogramming</span>
+          <span class="prog-tag">EFT</span>
+          <span class="prog-tag">Regression</span>
+        </div>
+      </div>
+      <div class="prog-card-footer">
+        <span class="prog-duration">⏱ 8 weekends · 30 days</span>
+        <a href="#enroll" class="prog-cta">Enroll →</a>
+      </div>
+    </div>
+
+    <!-- 4. Career -->
+    <div class="prog-card prog-car reveal" style="transition-delay:0.24s">
+      <div class="prog-card-top">
+        <div class="prog-bg-shape"></div>
+        <div class="prog-card-num">Program 04</div>
+        <div class="prog-icon-wrap">🧭</div>
+        <div class="prog-name">Career<br>Clarity</div>
+        <div class="prog-name-hi">करियर स्पष्टता</div>
+      </div>
+      <div class="prog-card-body">
+        <div class="prog-divider"></div>
+        <div class="prog-target">For those lost in the wrong career, afraid to follow their purpose, or stuck between what they do and who they truly are.</div>
+        <div class="prog-outcome">Swadharma clarity + the confidence to live your true purpose</div>
+        <div class="prog-tags">
+          <span class="prog-tag">Swadharma Inquiry</span>
+          <span class="prog-tag">Hypnotherapy</span>
+          <span class="prog-tag">NLP</span>
+        </div>
+      </div>
+      <div class="prog-card-footer">
+        <span class="prog-duration">⏱ 8 weekends · 30 days</span>
+        <a href="#enroll" class="prog-cta">Enroll →</a>
+      </div>
+    </div>
+
+    <!-- 5. Child Mind -->
+    <div class="prog-card prog-kid reveal" style="transition-delay:0.32s">
+      <div class="prog-card-top">
+        <div class="prog-bg-shape"></div>
+        <div class="prog-card-num">Program 05</div>
+        <div class="prog-icon-wrap">⭐</div>
+        <div class="prog-name">Child Mind<br>Transformation</div>
+        <div class="prog-name-hi">बाल मन परिवर्तन</div>
+      </div>
+      <div class="prog-card-body">
+        <div class="prog-divider"></div>
+        <div class="prog-target">For parents witnessing their child's anxiety, anger, learning struggles, or loss of confidence and joy.</div>
+        <div class="prog-outcome">Parenting mastery + restoring your child's confidence and peace</div>
+        <div class="prog-tags">
+          <span class="prog-tag">Family Constellation</span>
+          <span class="prog-tag">Inner Child</span>
+          <span class="prog-tag">EFT</span>
+        </div>
+      </div>
+      <div class="prog-card-footer">
+        <span class="prog-duration">⏱ 8 weekends · 30 days</span>
+        <a href="#enroll" class="prog-cta">Enroll →</a>
+      </div>
+    </div>
+
+    <!-- 6. Stress -->
+    <div class="prog-card prog-str reveal" style="transition-delay:0.4s">
+      <div class="prog-card-top">
+        <div class="prog-bg-shape"></div>
+        <div class="prog-card-num">Program 06</div>
+        <div class="prog-icon-wrap">🍃</div>
+        <div class="prog-name">Stress &<br>Overthinking</div>
+        <div class="prog-name-hi">तनाव से मुक्ति</div>
+      </div>
+      <div class="prog-card-body">
+        <div class="prog-divider"></div>
+        <div class="prog-target">For the overactive mind that won't rest — anxiety, overthinking, burnout, and the nervous system that never switches off.</div>
+        <div class="prog-outcome">Mental clarity + nervous system reset + deep lasting calm</div>
+        <div class="prog-tags">
+          <span class="prog-tag">Yoga Nidra</span>
+          <span class="prog-tag">EFT</span>
+          <span class="prog-tag">Hypnotherapy</span>
+        </div>
+      </div>
+      <div class="prog-card-footer">
+        <span class="prog-duration">⏱ 8 weekends · 30 days</span>
+        <a href="#enroll" class="prog-cta">Enroll →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- JOURNEY SECTION -->
+<section class="journey-section" id="journey">
+  <div class="journey-inner">
+    <div class="journey-header reveal">
+      <div class="section-eyebrow" style="color:var(--gold);--tw:var(--gold)">The 30-Day Arc</div>
+      <h2 class="section-title" style="color:var(--white)">Your <em style="color:var(--gold)">Healing</em> Journey</h2>
+      <p class="section-title-hi" style="color:rgba(255,255,255,.4)">चार सप्ताह — चार परतें — एक नई ज़िंदगी</p>
+    </div>
+    <div class="journey-grid">
+      <div class="journey-step reveal">
+        <div class="journey-dot">
+          🔍<span class="journey-step-num">1</span>
+        </div>
+        <div class="journey-step-title">Week 1<br>Awareness</div>
+        <div class="journey-step-desc">Identify the root emotional patterns behind your pain. Psychoeducation in Vedic psychology. Trigger mapping. Journaling begins.</div>
+      </div>
+      <div class="journey-step reveal" style="transition-delay:0.1s">
+        <div class="journey-dot">
+          🌊<span class="journey-step-num">2</span>
+        </div>
+        <div class="journey-step-title">Week 2<br>Release</div>
+        <div class="journey-step-desc">Subconscious clearing through EFT, guided hypnotherapy, visualization. Forgiveness work. Letting go of what no longer serves.</div>
+      </div>
+      <div class="journey-step reveal" style="transition-delay:0.2s">
+        <div class="journey-dot">
+          ✨<span class="journey-step-num">3</span>
+        </div>
+        <div class="journey-step-title">Week 3<br>Reprogramming</div>
+        <div class="journey-step-desc">Installing new beliefs through affirmations, future-self visualization, Sankalp practice. Redesigning your identity from within.</div>
+      </div>
+      <div class="journey-step reveal" style="transition-delay:0.3s">
+        <div class="journey-dot">
+          🏡<span class="journey-step-num">4</span>
+        </div>
+        <div class="journey-step-title">Week 4<br>Integration</div>
+        <div class="journey-step-desc">Anchoring your new self into daily life. Creating your personal Life Operating System. Graduation ceremony. Lifelong alumni access.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="testimonials-inner">
+    <div class="testimonials-header reveal">
+      <div class="section-eyebrow">Transformation Stories</div>
+      <h2 class="section-title">Real People. <em>Real Healing.</em></h2>
+      <p class="section-title-hi">उनकी ज़िंदगी बदली — आपकी बदलेगी</p>
+    </div>
+    <div class="testimonials-track">
+      <div class="testi-card reveal">
+        <span class="testi-program-badge" style="background:var(--r1xl);color:var(--r1)">❤ Relationship</span>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"15 saalon ki shaadi mein pehli baar samjha ki main apni wife se nahi, apne bachchpan ke dard se lad raha tha. Yeh program ne meri zindagi badal di."</div>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#b8435a">RK</div>
+          <div>
+            <div class="testi-name">Rajesh Kumar</div>
+            <div class="testi-program">Relationship Mastery · Delhi</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal" style="transition-delay:0.1s">
+        <span class="testi-program-badge" style="background:var(--f1xl);color:var(--f1)">💚 Financial</span>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"I always believed money was not for people like me. In 30 days, ManuDada helped me see the exact moment this belief was born — and dissolve it completely. My income doubled within 3 months."</div>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#2e7a52">SP</div>
+          <div>
+            <div class="testi-name">Sunita Patel</div>
+            <div class="testi-program">Financial Abundance · Ahmedabad</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal" style="transition-delay:0.2s">
+        <span class="testi-program-badge" style="background:var(--e1xl);color:var(--e1)">🌊 Emotional</span>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Mujhe nahi pata tha ki andar itna dard tha. Pehle hafte mein rona aaya. Teesre hafte mein pehli baar chain ki neend aayi. 30 dino mein meri duniya badal gayi."</div>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#2e7d8c">AP</div>
+          <div>
+            <div class="testi-name">Ananya Sharma</div>
+            <div class="testi-program">Emotional Healing · Mumbai</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section class="founder-section" id="founder">
+  <div class="founder-inner max-w">
+    <div class="founder-visual reveal">
+      <div class="founder-frame">
+        <svg style="position:absolute;width:100%;height:100%;opacity:0.06" viewBox="0 0 400 500">
+          <circle cx="200" cy="250" r="180" stroke="#c9a84c" stroke-width="0.5" fill="none"/>
+          <circle cx="200" cy="250" r="140" stroke="#c9a84c" stroke-width="0.5" fill="none"/>
+          <circle cx="200" cy="250" r="100" stroke="#c9a84c" stroke-width="0.5" fill="none"/>
+          <line x1="200" y1="70" x2="200" y2="430" stroke="#c9a84c" stroke-width="0.3"/>
+          <line x1="20" y1="250" x2="380" y2="250" stroke="#c9a84c" stroke-width="0.3"/>
+        </svg>
+        <div class="founder-frame-content">
+          <div style="font-size:72px">🧘</div>
+          <div class="founder-frame-name">Manoj Jain</div>
+          <div class="founder-frame-title">ManuDada</div>
+        </div>
+      </div>
+      <div class="founder-badge">
+        <span class="founder-badge-num">30+</span>
+        <span class="founder-badge-label">Years of<br>Healing</span>
+      </div>
+    </div>
+    <div class="founder-content reveal" style="transition-delay:0.15s">
+      <div class="section-eyebrow">Meet Your Guide</div>
+      <h2 class="section-title">Manoj Jain<br><em>"ManuDada"</em></h2>
+      <div class="founder-quote">
+        "Healing nahi hai kuch special log ke liye. Yeh har insaan ka janam-siddh adhikaar hai — main bas woh raasta dikhata hoon jo pehle se aapke andar hai."
+      </div>
+      <p class="founder-desc">
+        Manoj Jain — lovingly called ManuDada by thousands of students — has been working in emotional healing and Vedic psychology for over 30 years. Founder of HealersMeet and the Mission Niramya movement, he bridges ancient Indian wisdom with modern therapeutic science.
+      </p>
+      <p class="founder-desc">
+        His programs have transformed thousands of lives across India — from housewives to corporate executives, from students to grandparents. Every method he teaches, he has lived himself.
+      </p>
+      <div class="founder-creds">
+        <span class="founder-cred">✓ Certified Hypnotherapist</span>
+        <span class="founder-cred">✓ NLP Master Practitioner</span>
+        <span class="founder-cred">✓ Vedic Psychology</span>
+        <span class="founder-cred">✓ Medhavi University</span>
+        <span class="founder-cred">✓ HealersMeet Founder</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="enroll">
+  <svg class="cta-mandala" viewBox="0 0 400 400" fill="none">
+    <circle cx="200" cy="200" r="190" stroke="#c9a84c" stroke-width="0.4"/>
+    <circle cx="200" cy="200" r="150" stroke="#c9a84c" stroke-width="0.4"/>
+    <circle cx="200" cy="200" r="110" stroke="#c9a84c" stroke-width="0.4"/>
+    <polygon points="200,20 380,310 20,310" stroke="#c9a84c" stroke-width="0.3" fill="none"/>
+    <polygon points="200,380 20,90 380,90" stroke="#c9a84c" stroke-width="0.3" fill="none"/>
+  </svg>
+  <div class="cta-inner reveal">
+    <div class="section-eyebrow" style="color:var(--gold);justify-content:center">Begin Your Journey</div>
+    <h2 class="cta-title">Your Healing<br><em>Begins Today.</em></h2>
+    <p class="cta-title-hi">अभी शुरू करें — पहला कदम सबसे ज़रूरी है</p>
+    <p class="cta-desc">
+      Join thousands of people who chose to stop carrying the weight of old wounds. Your 30-day transformation is waiting. Live Zoom sessions. AI workbook. Daily ManuDada voice messages. Community of healers.
+    </p>
+    <div class="cta-actions">
+      <a href="#programs" class="btn-primary" style="font-size:15px;padding:17px 40px">Choose Your Program 🪷</a>
+      <a href="https://wa.me/919981445177?text=Namaste!%20I%20want%20to%20know%20about%20Inner%20Zen%20Wellness%20programs" class="btn-secondary" style="color:rgba(255,255,255,0.75)">WhatsApp ManuDada <span class="btn-arrow">→</span></a>
+    </div>
+    <p class="cta-guarantee">✓ 30-day money-back guarantee &nbsp;·&nbsp; ✓ Hindi + English &nbsp;·&nbsp; ✓ Live Zoom sessions</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <div class="nav-logo-icon">🪷</div>
+    Inner Zen Wellness
+  </div>
+  <div class="footer-links">
+    <a href="#programs">Programs</a>
+    <a href="#founder">About ManuDada</a>
+    <a href="https://healersmeet.com">HealersMeet</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Contact</a>
+  </div>
+  <div class="footer-copy">© 2026 Inner Zen Wellness · Mission Niramya · healersmeet.com</div>
+</footer>
+
+<!-- STICKY ENROLL BAR -->
+<div class="sticky-bar" id="stickyBar">
+  <div class="sticky-bar-text">Inner Zen Wellness — <strong>6 Programs. 30 Days. One Life Changed.</strong></div>
+  <a href="#programs" class="btn-primary" style="font-size:13px;padding:10px 24px">Choose a Program →</a>
+</div>
+
+<script>
+// Nav scroll
+const nav = document.getElementById('mainNav');
+const sticky = document.getElementById('stickyBar');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+  sticky.classList.toggle('visible', window.scrollY > 600);
+});
+
+// Reveal on scroll
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
