@@ -859,6 +859,50 @@ footer {
 .sticky-bar-text { font-size: 14px; color: rgba(255,255,255,0.7); }
 .sticky-bar-text strong { color: var(--gold); }
 @media(max-width:600px){ .sticky-bar { padding: 12px 20px; } }
+
+/* Particle sizes and animation delays */
+.particle-1 { width:6px;height:6px;top:20%;left:15%;animation-delay:0s;animation-duration:7s }
+.particle-2 { width:4px;height:4px;top:60%;left:25%;animation-delay:2s;animation-duration:9s }
+.particle-3 { width:5px;height:5px;top:35%;left:70%;animation-delay:4s;animation-duration:6s }
+.particle-4 { width:3px;height:3px;top:75%;left:55%;animation-delay:1s;animation-duration:11s }
+.particle-5 { width:7px;height:7px;top:15%;left:85%;animation-delay:3s;animation-duration:8s }
+
+/* Program card reveal delays */
+.prog-card-delay-1 { transition-delay:0.08s }
+.prog-card-delay-2 { transition-delay:0.16s }
+.prog-card-delay-3 { transition-delay:0.24s }
+.prog-card-delay-4 { transition-delay:0.32s }
+.prog-card-delay-5 { transition-delay:0.4s }
+
+/* Journey section styles */
+.section-eyebrow-gold { color:var(--gold);--tw:var(--gold) }
+.section-title-white { color:var(--white) }
+.section-title-gold-em { color:var(--gold) }
+.section-title-hi-faded { color:rgba(255,255,255,.4) }
+.journey-step-delay-1 { transition-delay:0.1s }
+.journey-step-delay-2 { transition-delay:0.2s }
+.journey-step-delay-3 { transition-delay:0.3s }
+
+/* Testimonial badges */
+.testi-badge-relationship { background:var(--r1xl);color:var(--r1) }
+.testi-badge-financial { background:var(--f1xl);color:var(--f1) }
+.testi-badge-emotional { background:var(--e1xl);color:var(--e1) }
+.testi-avatar-rel { background:#b8435a }
+.testi-avatar-fin { background:#2e7a52 }
+.testi-avatar-emo { background:#2e7d8c }
+.testi-card-delay-1 { transition-delay:0.1s }
+.testi-card-delay-2 { transition-delay:0.2s }
+
+/* Founder section */
+.founder-svg-bg { position:absolute;width:100%;height:100%;opacity:0.06 }
+.founder-emoji { font-size:72px }
+.founder-content-delay { transition-delay:0.15s }
+
+/* CTA section */
+.section-eyebrow-gold-center { color:var(--gold);justify-content:center }
+.btn-primary-cta { font-size:15px;padding:17px 40px }
+.btn-secondary-light { color:rgba(255,255,255,0.75) }
+.sticky-btn { font-size:13px;padding:10px 24px }
 </style>
 </head>
 <body>
@@ -882,14 +926,14 @@ footer {
 <section class="hero" id="home">
 
   <!-- Animated particles -->
-  <div class="particle" style="width:6px;height:6px;top:20%;left:15%;animation-delay:0s;animation-duration:7s"></div>
-  <div class="particle" style="width:4px;height:4px;top:60%;left:25%;animation-delay:2s;animation-duration:9s"></div>
-  <div class="particle" style="width:5px;height:5px;top:35%;left:70%;animation-delay:4s;animation-duration:6s"></div>
-  <div class="particle" style="width:3px;height:3px;top:75%;left:55%;animation-delay:1s;animation-duration:11s"></div>
-  <div class="particle" style="width:7px;height:7px;top:15%;left:85%;animation-delay:3s;animation-duration:8s"></div>
+  <div class="particle particle-1"></div>
+  <div class="particle particle-2"></div>
+  <div class="particle particle-3"></div>
+  <div class="particle particle-4"></div>
+  <div class="particle particle-5"></div>
 
   <!-- Mandala SVGs -->
-  <svg class="mandala-bg" viewBox="0 0 400 400" fill="none">
+  <svg class="mandala-bg" viewBox="0 0 400 400" fill="none" focusable="false">
     <circle cx="200" cy="200" r="190" stroke="#c9a84c" stroke-width="0.5"/>
     <circle cx="200" cy="200" r="150" stroke="#c9a84c" stroke-width="0.5"/>
     <circle cx="200" cy="200" r="110" stroke="#c9a84c" stroke-width="0.5"/>
@@ -1009,7 +1053,7 @@ footer {
     </div>
 
     <!-- 2. Emotional -->
-    <div class="prog-card prog-emo reveal" style="transition-delay:0.08s">
+    <div class="prog-card prog-emo reveal prog-card-delay-1">
       <div class="prog-card-top">
         <div class="prog-bg-shape"></div>
         <div class="prog-card-num">Program 02</div>
@@ -1034,7 +1078,7 @@ footer {
     </div>
 
     <!-- 3. Financial -->
-    <div class="prog-card prog-fin reveal" style="transition-delay:0.16s">
+    <div class="prog-card prog-fin reveal prog-card-delay-2">
       <div class="prog-card-top">
         <div class="prog-bg-shape"></div>
         <div class="prog-card-num">Program 03</div>
@@ -1059,7 +1103,7 @@ footer {
     </div>
 
     <!-- 4. Career -->
-    <div class="prog-card prog-car reveal" style="transition-delay:0.24s">
+    <div class="prog-card prog-car reveal prog-card-delay-3">
       <div class="prog-card-top">
         <div class="prog-bg-shape"></div>
         <div class="prog-card-num">Program 04</div>
@@ -1084,7 +1128,7 @@ footer {
     </div>
 
     <!-- 5. Child Mind -->
-    <div class="prog-card prog-kid reveal" style="transition-delay:0.32s">
+    <div class="prog-card prog-kid reveal prog-card-delay-4">
       <div class="prog-card-top">
         <div class="prog-bg-shape"></div>
         <div class="prog-card-num">Program 05</div>
@@ -1109,12 +1153,12 @@ footer {
     </div>
 
     <!-- 6. Stress -->
-    <div class="prog-card prog-str reveal" style="transition-delay:0.4s">
+    <div class="prog-card prog-str reveal prog-card-delay-5">
       <div class="prog-card-top">
         <div class="prog-bg-shape"></div>
         <div class="prog-card-num">Program 06</div>
         <div class="prog-icon-wrap">🍃</div>
-        <div class="prog-name">Stress &<br>Overthinking</div>
+        <div class="prog-name">Stress &amp;<br>Overthinking</div>
         <div class="prog-name-hi">तनाव से मुक्ति</div>
       </div>
       <div class="prog-card-body">
@@ -1140,9 +1184,9 @@ footer {
 <section class="journey-section" id="journey">
   <div class="journey-inner">
     <div class="journey-header reveal">
-      <div class="section-eyebrow" style="color:var(--gold);--tw:var(--gold)">The 30-Day Arc</div>
-      <h2 class="section-title" style="color:var(--white)">Your <em style="color:var(--gold)">Healing</em> Journey</h2>
-      <p class="section-title-hi" style="color:rgba(255,255,255,.4)">चार सप्ताह — चार परतें — एक नई ज़िंदगी</p>
+      <div class="section-eyebrow section-eyebrow-gold">The 30-Day Arc</div>
+      <h2 class="section-title section-title-white">Your <em class="section-title-gold-em">Healing</em> Journey</h2>
+      <p class="section-title-hi section-title-hi-faded">चार सप्ताह — चार परतें — एक नई ज़िंदगी</p>
     </div>
     <div class="journey-grid">
       <div class="journey-step reveal">
@@ -1152,21 +1196,21 @@ footer {
         <div class="journey-step-title">Week 1<br>Awareness</div>
         <div class="journey-step-desc">Identify the root emotional patterns behind your pain. Psychoeducation in Vedic psychology. Trigger mapping. Journaling begins.</div>
       </div>
-      <div class="journey-step reveal" style="transition-delay:0.1s">
+      <div class="journey-step reveal journey-step-delay-1">
         <div class="journey-dot">
           🌊<span class="journey-step-num">2</span>
         </div>
         <div class="journey-step-title">Week 2<br>Release</div>
         <div class="journey-step-desc">Subconscious clearing through EFT, guided hypnotherapy, visualization. Forgiveness work. Letting go of what no longer serves.</div>
       </div>
-      <div class="journey-step reveal" style="transition-delay:0.2s">
+      <div class="journey-step reveal journey-step-delay-2">
         <div class="journey-dot">
           ✨<span class="journey-step-num">3</span>
         </div>
         <div class="journey-step-title">Week 3<br>Reprogramming</div>
         <div class="journey-step-desc">Installing new beliefs through affirmations, future-self visualization, Sankalp practice. Redesigning your identity from within.</div>
       </div>
-      <div class="journey-step reveal" style="transition-delay:0.3s">
+      <div class="journey-step reveal journey-step-delay-3">
         <div class="journey-dot">
           🏡<span class="journey-step-num">4</span>
         </div>
@@ -1187,35 +1231,35 @@ footer {
     </div>
     <div class="testimonials-track">
       <div class="testi-card reveal">
-        <span class="testi-program-badge" style="background:var(--r1xl);color:var(--r1)">❤ Relationship</span>
+        <span class="testi-program-badge testi-badge-relationship">❤ Relationship</span>
         <div class="testi-stars">★★★★★</div>
         <div class="testi-text">"15 saalon ki shaadi mein pehli baar samjha ki main apni wife se nahi, apne bachchpan ke dard se lad raha tha. Yeh program ne meri zindagi badal di."</div>
         <div class="testi-author">
-          <div class="testi-avatar" style="background:#b8435a">RK</div>
+          <div class="testi-avatar testi-avatar-rel">RK</div>
           <div>
             <div class="testi-name">Rajesh Kumar</div>
             <div class="testi-program">Relationship Mastery · Delhi</div>
           </div>
         </div>
       </div>
-      <div class="testi-card reveal" style="transition-delay:0.1s">
-        <span class="testi-program-badge" style="background:var(--f1xl);color:var(--f1)">💚 Financial</span>
+      <div class="testi-card reveal testi-card-delay-1">
+        <span class="testi-program-badge testi-badge-financial">💚 Financial</span>
         <div class="testi-stars">★★★★★</div>
         <div class="testi-text">"I always believed money was not for people like me. In 30 days, ManuDada helped me see the exact moment this belief was born — and dissolve it completely. My income doubled within 3 months."</div>
         <div class="testi-author">
-          <div class="testi-avatar" style="background:#2e7a52">SP</div>
+          <div class="testi-avatar testi-avatar-fin">SP</div>
           <div>
             <div class="testi-name">Sunita Patel</div>
             <div class="testi-program">Financial Abundance · Ahmedabad</div>
           </div>
         </div>
       </div>
-      <div class="testi-card reveal" style="transition-delay:0.2s">
-        <span class="testi-program-badge" style="background:var(--e1xl);color:var(--e1)">🌊 Emotional</span>
+      <div class="testi-card reveal testi-card-delay-2">
+        <span class="testi-program-badge testi-badge-emotional">🌊 Emotional</span>
         <div class="testi-stars">★★★★★</div>
         <div class="testi-text">"Mujhe nahi pata tha ki andar itna dard tha. Pehle hafte mein rona aaya. Teesre hafte mein pehli baar chain ki neend aayi. 30 dino mein meri duniya badal gayi."</div>
         <div class="testi-author">
-          <div class="testi-avatar" style="background:#2e7d8c">AP</div>
+          <div class="testi-avatar testi-avatar-emo">AP</div>
           <div>
             <div class="testi-name">Ananya Sharma</div>
             <div class="testi-program">Emotional Healing · Mumbai</div>
@@ -1231,7 +1275,7 @@ footer {
   <div class="founder-inner max-w">
     <div class="founder-visual reveal">
       <div class="founder-frame">
-        <svg style="position:absolute;width:100%;height:100%;opacity:0.06" viewBox="0 0 400 500">
+        <svg class="founder-svg-bg" viewBox="0 0 400 500" focusable="false">
           <circle cx="200" cy="250" r="180" stroke="#c9a84c" stroke-width="0.5" fill="none"/>
           <circle cx="200" cy="250" r="140" stroke="#c9a84c" stroke-width="0.5" fill="none"/>
           <circle cx="200" cy="250" r="100" stroke="#c9a84c" stroke-width="0.5" fill="none"/>
@@ -1239,7 +1283,7 @@ footer {
           <line x1="20" y1="250" x2="380" y2="250" stroke="#c9a84c" stroke-width="0.3"/>
         </svg>
         <div class="founder-frame-content">
-          <div style="font-size:72px">🧘</div>
+          <div class="founder-emoji">🧘</div>
           <div class="founder-frame-name">Manoj Jain</div>
           <div class="founder-frame-title">ManuDada</div>
         </div>
@@ -1249,7 +1293,7 @@ footer {
         <span class="founder-badge-label">Years of<br>Healing</span>
       </div>
     </div>
-    <div class="founder-content reveal" style="transition-delay:0.15s">
+    <div class="founder-content reveal founder-content-delay">
       <div class="section-eyebrow">Meet Your Guide</div>
       <h2 class="section-title">Manoj Jain<br><em>"ManuDada"</em></h2>
       <div class="founder-quote">
@@ -1274,7 +1318,7 @@ footer {
 
 <!-- CTA -->
 <section class="cta-section" id="enroll">
-  <svg class="cta-mandala" viewBox="0 0 400 400" fill="none">
+  <svg class="cta-mandala" viewBox="0 0 400 400" fill="none" focusable="false">
     <circle cx="200" cy="200" r="190" stroke="#c9a84c" stroke-width="0.4"/>
     <circle cx="200" cy="200" r="150" stroke="#c9a84c" stroke-width="0.4"/>
     <circle cx="200" cy="200" r="110" stroke="#c9a84c" stroke-width="0.4"/>
@@ -1282,15 +1326,15 @@ footer {
     <polygon points="200,380 20,90 380,90" stroke="#c9a84c" stroke-width="0.3" fill="none"/>
   </svg>
   <div class="cta-inner reveal">
-    <div class="section-eyebrow" style="color:var(--gold);justify-content:center">Begin Your Journey</div>
+    <div class="section-eyebrow section-eyebrow-gold-center">Begin Your Journey</div>
     <h2 class="cta-title">Your Healing<br><em>Begins Today.</em></h2>
     <p class="cta-title-hi">अभी शुरू करें — पहला कदम सबसे ज़रूरी है</p>
     <p class="cta-desc">
       Join thousands of people who chose to stop carrying the weight of old wounds. Your 30-day transformation is waiting. Live Zoom sessions. AI workbook. Daily ManuDada voice messages. Community of healers.
     </p>
     <div class="cta-actions">
-      <a href="#programs" class="btn-primary" style="font-size:15px;padding:17px 40px">Choose Your Program 🪷</a>
-      <a href="https://wa.me/919981445177?text=Namaste!%20I%20want%20to%20know%20about%20Inner%20Zen%20Wellness%20programs" class="btn-secondary" style="color:rgba(255,255,255,0.75)">WhatsApp ManuDada <span class="btn-arrow">→</span></a>
+      <a href="#programs" class="btn-primary btn-primary-cta">Choose Your Program 🪷</a>
+      <a href="https://wa.me/919981445177?text=Namaste!%20I%20want%20to%20know%20about%20Inner%20Zen%20Wellness%20programs" class="btn-secondary btn-secondary-light">WhatsApp ManuDada <span class="btn-arrow">→</span></a>
     </div>
     <p class="cta-guarantee">✓ 30-day money-back guarantee &nbsp;·&nbsp; ✓ Hindi + English &nbsp;·&nbsp; ✓ Live Zoom sessions</p>
   </div>
@@ -1315,7 +1359,7 @@ footer {
 <!-- STICKY ENROLL BAR -->
 <div class="sticky-bar" id="stickyBar">
   <div class="sticky-bar-text">Inner Zen Wellness — <strong>6 Programs. 30 Days. One Life Changed.</strong></div>
-  <a href="#programs" class="btn-primary" style="font-size:13px;padding:10px 24px">Choose a Program →</a>
+  <a href="#programs" class="btn-primary sticky-btn">Choose a Program →</a>
 </div>
 
 <script>
